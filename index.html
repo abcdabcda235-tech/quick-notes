@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Quick Notes</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div id="auth-section">
+    <h1 class="header">Quick Notes</h1>
+    <input id="email" placeholder="Email" />
+    <input id="password" type="password" placeholder="Password" />
+    <button onclick="signUp()">Sign Up</button>
+    <button onclick="logIn()">Log In</button>
+  </div>
+
+  <div id="notes-section" style="display:none;">
+    <textarea id="note" placeholder="Write a note..."></textarea>
+    <button onclick="addNote()">Add Note</button>
+    <h3>Your Notes:</h3>
+    <ul id="notes-list"></ul>
+    <button onclick="logOut()">Log Out</button>
+  </div>
+
+  <script src="https://unpkg.com/@supabase/supabase-js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>

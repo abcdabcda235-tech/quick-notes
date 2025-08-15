@@ -1,0 +1,90 @@
+/* --- Global Styles --- */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4f8;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+/* --- Container --- */
+body > div,
+#auth-section,
+#notes-section {
+  background: #fff;
+  padding: 30px 40px;
+  margin-top: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 350px;
+}
+
+/* --- Inputs --- */
+input,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* --- Textarea --- */
+textarea {
+  resize: none;
+  min-height: 80px;
+}
+
+/* --- Buttons --- */
+button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s all;
+  margin-top: 5px;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+/* --- Notes List --- */
+ul#notes-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+ul#notes-list li {
+  background: #e0e7ff;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  color: #1e293b;
+  word-wrap: break-word;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Responsive --- */
+@media (max-width: 400px) {
+  body > div,
+  #auth-section,
+  #notes-section {
+    width: 90%;
+    padding: 20px;
+  }
+}
